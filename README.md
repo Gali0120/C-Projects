@@ -22,3 +22,13 @@ Command-line performance evaluation tool. Users select a department, enter how m
 - C
 - Python
 - JavaScript
+
+## How to Run
+
+Compile with:
+gcc Library_Sim.c -o library_sim
+gcc Eval_Sim.c -o eval_sim
+
+Run with:
+./library_sim
+./eval_sim
